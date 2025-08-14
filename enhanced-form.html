@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         body {
+            line-height: 1.6;
+            margin: 20px;}
+        header, main, footer {
+            max-width: 800px;
+            margin: auto;}
+         table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1em 0;
+        }
+        table, th, td {
+            border: 1px solid #444;
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+        form {
+            margin-top: 20px;
+            display: grid;
+            gap: 15px;
+        }
+        label {
+            font-weight: bold;
+        }
+        input, select, textarea, button {
+            padding: 8px;
+            width: 100%;
+            max-width: 100%;
+        }
+        video, img {
+            max-width: 100%;
+            height: auto;
+        }
+        button{
+            width: 100px;
+        }
+        footer {
+            text-align: center;
+            font-size: 0.9em;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+         <h1>Enhanced HTML5 Form Example</h1>
+        <p>This page demonstrates the use of semantic HTML, tables, lists, media, and a fully-featured form with HTML5 validation.</p>
+    </header>
+    <main>
+        <section>
+            <h2>Our Services</h2>
+            <ol style="list-style-type: upper-roman;">
+                <li>Web Development</li>
+                <li>UI/UX Design</li>
+                <li>SEO Optimization</li>
+                <li>Accessibility Audits</li>
+            </ol>
+        </section>
+        <section>
+            <h2>Pricing Table</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Service</th>
+                        <th>Basic</th>
+                        <th>Premium</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Web Development</td>
+                        <td>$500</td>
+                        <td>$1200</td>
+                    </tr>
+                    <tr>
+                        <td>UI/UX Design</td>
+                        <td>$300</td>
+                        <td>$800</td>
+                    </tr>
+                    <tr>
+                        <td>SEO Optimization</td>
+                        <td>$200</td>
+                        <td>$600</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>Registration Form</h2>
+            <form action="#" method="post" autocomplete="on">
+                <div>
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                </div>
+
+                <div>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <div>
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+1234567890" pattern="^\+?\d{10,15}$" required>
+                </div>
+
+                <div>
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob" required>
+                </div>
+
+                <div>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" placeholder="Minimum 6 characters" minlength="6" required>
+                </div>
+
+                <div>
+                    <label for="country">Country:</label>
+                    <select id="country" name="country" required>
+                        <option value="">--Select--</option>
+                        <option value="usa">United States</option>
+                        <option value="uk">United Kingdom</option>
+                        <option value="nigeria">Nigeria</option>
+                        <option value="canada">Canada</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="newsletter">Subscribe to Newsletter:</label>
+                    <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                </div>
+
+                <div>
+                    <label for="readonly-field">Referral Code (Read-only):</label>
+                    <input type="text" id="readonly-field" name="referral" value="WELCOME2025" readonly>
+                </div>
+
+                <div>
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+                </div>
+            </form>
+        </section>
+        <section>
+            <h2>Introduction Video</h2>
+            <video src="intro.mp4" type="video/mp4" controls muted autoplay>
+               Sip some coffee
+            </video>
+        </section>
+
+    </main>
+    <footer>
+        <p>&copy; 2025 Chimdiogo Ezike. All rights reserved.</p>
+    </footer>
+</body>
+</html>
